@@ -1,0 +1,7 @@
+{
+  "name": "Vibex AI",
+  "description": "Vibex AI is a creative powerhouse for generating memes, analyzing visual context, and creating cinematic videos using the latest Gemini and Veo models.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
